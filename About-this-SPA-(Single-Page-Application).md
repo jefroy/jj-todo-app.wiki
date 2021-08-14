@@ -1,3 +1,5 @@
+### View the site here: https://jj-todo-app.web.app/
+
 ### Technologies used:
 - [React JS](https://reactjs.org/) for the frontend
 - [Firebase](https://firebase.google.com/) for hosting and firestore (database)
